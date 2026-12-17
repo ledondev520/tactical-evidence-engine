@@ -1,0 +1,71 @@
+{
+  "url": "https://withkeya.com/play/tactical-evidence/",
+  "verified_utc": "2026-12-17T06:45:25Z",
+  "browser": "Ego Lite Chromium, desktop and emulated phone",
+  "release": "99903c32de83",
+  "anonymous_files_checked": 1099,
+  "checks": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "initial": "CELL\nF7\nROUNDS\n121 / 265\nCASTS\n126\nTOP Z BAND\n2 to 4 m",
+      "overflow": 0,
+      "button": "Coach brief copied.",
+      "help": {
+        "width": 826,
+        "overflow": 0,
+        "context": "Lotus · F7 · Smoke"
+      },
+      "keys": [
+        "F7",
+        "C6",
+        "G3",
+        "G4",
+        "C8"
+      ],
+      "evidence": true,
+      "reset": true,
+      "defense": "121 / 146; 31 / 104 full",
+      "operator": true,
+      "self": "C6 41 / 52",
+      "abyss": "150/151, 925/926",
+      "helpCopy": "Coach brief copied.",
+      "keyCopy": "Coach brief copied.",
+      "failedResources": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "initial": "CELL\nF7\nROUNDS\n121 / 265\nCASTS\n126\nTOP Z BAND\n2 to 4 m",
+      "overflow": 0,
+      "button": "Coach brief copied.",
+      "help": {
+        "width": 354,
+        "overflow": 0,
+        "context": "Lotus · F7 · Smoke"
+      },
+      "keys": [
+        "F7",
+        "C6",
+        "G3",
+        "G4",
+        "C8"
+      ],
+      "evidence": true,
+      "reset": true,
+      "defense": "121 / 146; 31 / 104 full",
+      "operator": true,
+      "self": "C6 41 / 52",
+      "abyss": "150/151, 925/926",
+      "mobileJump": true,
+      "helpCopy": "Coach brief copied.",
+      "keyCopy": "Coach brief copied.",
+      "failedResources": 0
+    }
+  ],
+  "copied_sample_sha256": "77ec50518bf3f940f9cd77293e5bb5a6f53080483d931184606c14ef37b7742d"
+}

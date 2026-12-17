@@ -1,0 +1,162 @@
+{
+  "browser": "Ego Chromium 158 via CDP",
+  "scale": 2,
+  "cache_disabled": true,
+  "transport": "loopback HTTP",
+  "measure": "Navigation start to the second animation frame after the first visible grid and readout. Encoded body bytes exclude headers.",
+  "series_index": 857,
+  "sha256": "2d2b89275bf8e5e20d371e2bb73422fd0674e8592428fa3bfad91b0e6378ca2a",
+  "status_404": 0,
+  "server_stopped": true,
+  "before": {
+    "data_bytes": 12088760,
+    "page_bytes": 12119438,
+    "files": [
+      "aggregated_scouting.json"
+    ],
+    "viewports": {
+      "1280": {
+        "ms": [
+          195.3,
+          209.8,
+          228.6,
+          195.8,
+          218.1
+        ],
+        "median_ms": 209.8
+      },
+      "390": {
+        "ms": [
+          221.7,
+          199.8,
+          231.1,
+          194.3,
+          188.7
+        ],
+        "median_ms": 199.8
+      }
+    }
+  },
+  "after": {
+    "data_bytes": 64699,
+    "page_bytes": 105711,
+    "files": [
+      "79-lotus.json",
+      "96-lotus.json",
+      "manifest.json"
+    ],
+    "viewports": {
+      "1280": {
+        "ms": [
+          86.1,
+          113.4,
+          73.5,
+          124.3,
+          67.9
+        ],
+        "median_ms": 86.1
+      },
+      "390": {
+        "ms": [
+          116.3,
+          118,
+          118.7,
+          119.5,
+          66.6
+        ],
+        "median_ms": 118
+      }
+    }
+  },
+  "data_reduction_percent": 99.4648,
+  "console_errors": 0,
+  "horizontal_overflows": 0,
+  "interaction_columns": "Each brief records cell, side split and click to second frame in ms. Initial, cold and warm count cumulative data requests on load, after five briefs and after reset.",
+  "interaction_runs": [
+    {
+      "width": 1280,
+      "states": 70,
+      "fails": [],
+      "briefs": [
+        [
+          "F7",
+          "Defense · G2 121/146 vs C9 1/134",
+          19.2
+        ],
+        [
+          "C6",
+          "Attack · SEN 0/115 vs C9 41/52",
+          52.7
+        ],
+        [
+          "G3",
+          "Attack · 100T 14/70 vs C9 73/92",
+          32.1
+        ],
+        [
+          "G4",
+          "Attack · NRG 3/38 vs C9 30/35",
+          42.2
+        ],
+        [
+          "C8",
+          "Attack · EG 20/26 vs C9 1/43",
+          55.1
+        ]
+      ],
+      "initial": 3,
+      "cold": 11,
+      "warm": 11,
+      "mapMs": 195.7,
+      "mapCalls": 12,
+      "issues": [],
+      "version": "Chrome/158.0.0.0"
+    },
+    {
+      "width": 390,
+      "states": 70,
+      "fails": [],
+      "briefs": [
+        [
+          "F7",
+          "Defense · G2 121/146 vs C9 1/134",
+          27.5
+        ],
+        [
+          "C6",
+          "Attack · SEN 0/115 vs C9 41/52",
+          73.7
+        ],
+        [
+          "G3",
+          "Attack · 100T 14/70 vs C9 73/92",
+          38
+        ],
+        [
+          "G4",
+          "Attack · NRG 3/38 vs C9 30/35",
+          73.6
+        ],
+        [
+          "C8",
+          "Attack · EG 20/26 vs C9 1/43",
+          54.5
+        ]
+      ],
+      "initial": 3,
+      "cold": 11,
+      "warm": 11,
+      "mapMs": 200.6,
+      "mapCalls": 12,
+      "issues": [],
+      "version": "Chrome/158.0.0.0"
+    }
+  ],
+  "assets": {
+    "web/app.js": "79aaafd834a5764b42ab436b2c4329a03ae991f165e9602d1bc96b14be9b6824",
+    "web/index.html": "c7b24170bad145716708d97e50a5e7e093afbaa22fac31bde18f470675ac8871",
+    "web/style.css": "cf4f9586fa5803bac55b2ca92de3864d2630b540d0ba35a11de5fc5af84de341",
+    "web/data/manifest.json": "bdb79bdbbafcccbcd6f21b16bd483e0b10ce0e5021f55a5b3e9c603c189356fe",
+    "evidence/visual_check_857_contact.jpg": "6ac2aba2c5ed6af5de0b95c87b2427666d08ab6a5814c26a284a8faa36dca176"
+  }
+}

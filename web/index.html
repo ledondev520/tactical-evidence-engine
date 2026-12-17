@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>Tactical Evidence Engine · VALORANT scouting</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="mark.svg">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap rail">
+      <div class="brand"><img width="34" height="34" src="mark.svg" alt="">Tactical Evidence Engine</div>
+      <nav aria-label="Perspective" class="switch">
+        <button id="scout" aria-pressed="true"><i data-icon="scan"></i>Opponent</button>
+        <button id="self" aria-pressed="false"><i data-icon="mirror"></i>Self-scouting</button>
+      </nav>
+      <div class="headerActions">
+        <button id="help" aria-label="Keyboard help" class="outline" aria-haspopup="dialog" aria-controls="helpDialog"><span aria-hidden="true">?</span> Help</button>
+        <button id="evidence" disabled class="outline" aria-haspopup="dialog"><i data-icon="book"></i>Evidence</button>
+      </div>
+    </div>
+  </header>
+  <p id="loading" class="wrap" role="status">Reading round evidence…</p>
+  <main class="wrap" hidden>
+    <section id="featured" hidden aria-labelledby="briefTitle">
+      <div class="bar">
+        <h2 id="briefTitle">Featured Matchup Briefs</h2>
+        <span id="coverage"></span>
+      </div>
+      <div id="briefs"></div>
+    </section>
+    <section class="filters" aria-label="Report filters">
+      <div class="identity">
+        <div id="badge" aria-hidden="true"></div>
+        <div class="nameBlock">
+          <label id="teamLabel" for="team">Opponent</label>
+          <div class="nameLine"><h1></h1><i data-icon="down"></i>
+            <select id="team"></select>
+          </div>
+        </div>
+      </div>
+      <div class="parameters">
+        <label><span>Map</span><span class="field"><i data-icon="map"></i><select id="map"></select><i data-icon="down"></i></span></label>
+        <label><span>Side</span><span class="field"><i data-icon="side"></i><select id="side">
+          <option value="all">Both sides</option><option value="attacker">Attack</option><option value="defender">Defense</option>
+        </select><i data-icon="down"></i></span></label>
+        <label><span>Economy</span><span class="field"><i data-icon="wallet"></i><select id="buy">
+          <option value="all">All buys</option><option value="eco">Eco</option><option value="light">Light</option><option value="full">Full</option>
+        </select><i data-icon="down"></i></span></label>
+        <button class="outline" id="reset" aria-label="Reset filters" title="Reset filters"><i data-icon="reset"></i></button>
+      </div>
+    </section>
+    <p id="issue" hidden role="alert">Report unavailable. Check the local data files. <button id="retry">Retry</button></p>
+    <div class="columns" aria-busy="true">
+      <section class="panel fieldPanel" aria-label="Position evidence">
+        <div class="bar">
+          <h2><i data-icon="layers"></i><span id="plotTitle">Utility heatmap</span></h2>
+          <div class="switch" role="group" aria-label="Map layer">
+            <button id="utility" aria-pressed="true"><i data-icon="heat"></i>Utility</button>
+            <button id="operator" aria-pressed="false"><i data-icon="scope"></i>Operator</button>
+          </div>
+        </div>
+        <div id="families" role="group" aria-label="Utility family"></div>
+        <p id="opNote" hidden>Starting cells at the end of freeze time</p>
+        <button id="quick" hidden><span id="quickTitle"></span><b id="quickStat"></b><i data-icon="down"></i></button>
+        <div class="chart">
+          <div class="canvas">
+            <div id="xAxis"></div><div id="yAxis"></div>
+            <div id="plot">
+              <canvas aria-hidden="true"></canvas>
+              <div id="cells" role="group" aria-label="Map cells, use arrow keys to explore"></div>
+              <span id="noData" hidden></span>
+            </div>
+          </div>
+          <div class="legend">
+            <span id="legendName"></span><span class="scale">0 <b></b><span id="max"></span></span>
+          </div>
+        </div>
+        <div id="readout" aria-live="polite"></div>
+      </section>
+      <div class="stack">
+        <section class="panel insight" tabindex="-1" aria-label="Coaching review">
+          <div class="bar"><h2><i data-icon="bolt"></i><span id="cardTitle">Anti-Strat</span></h2><span class="sample" id="sample"></span></div>
+          <div id="finding" aria-live="polite"></div>
+          <div class="copyActions">
+            <button id="copyBrief" class="outline" aria-keyshortcuts="c" disabled>Copy Coach Brief</button>
+            <span id="copyFeedback" role="status"></span>
+          </div>
+          <textarea id="copyFallback" aria-label="Coach brief for manual copying" readonly hidden></textarea>
+        </section>
+        <section class="panel profile" aria-label="Operator distribution">
+          <div class="bar"><h2><i data-icon="scope"></i>Operator profile</h2><button id="locate" aria-label="Show Operator positions" title="Show positions"><i data-icon="arrow"></i></button></div>
+          <div id="distribution"></div>
+        </section>
+      </div>
+    </div>
+    <footer><span><i data-icon="db"></i><span id="source"></span></span><span id="basis"></span></footer>
+  </main>
+  <dialog aria-labelledby="drawerTitle">
+    <div class="bar"><h2 id="drawerTitle"><i data-icon="book"></i>Evidence & method</h2>
+    <button aria-label="Close evidence" id="close"><i data-icon="close"></i></button></div>
+    <div id="method"></div>
+  </dialog>
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <div class="bar">
+      <div><p class="helpEyebrow">Quick reference</p><h2 id="helpTitle">Keyboard shortcuts</h2></div>
+      <form method="dialog"><button id="closeHelp" aria-label="Close keyboard help">×</button></form>
+    </div>
+    <div class="referenceGrid">
+    <section id="briefPreview" hidden aria-label="Selected coach brief">
+      <p class="helpEyebrow">Coach brief</p>
+      <h3 id="briefContext"></h3>
+      <p id="briefTeam"></p>
+      <strong id="briefMetric"></strong>
+      <p id="briefSample"></p>
+      <p class="helpEyebrow filmLabel">Replay check</p>
+      <p id="briefQuestion"></p>
+      <button id="previewCopy">Copy Coach Brief</button>
+    </section>
+    <dl class="shortcuts">
+      <div><dt><kbd>1</kbd>–<kbd>5</kbd></dt><dd>Select a featured preset</dd></div>
+      <div><dt><kbd>S</kbd></dt><dd>Toggle self-scouting</dd></div>
+      <div><dt><kbd>R</kbd></dt><dd>Reset filters</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>Copy Coach Brief</dd></div>
+      <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Move on grid, Enter selects</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Open keyboard help</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close dialog</dd></div>
+    </dl>
+    </div>
+  </dialog>
+</body>
+</html>

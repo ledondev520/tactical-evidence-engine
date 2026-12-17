@@ -1,0 +1,27 @@
+{
+  "commands": [
+    "air --version",
+    "air status --json",
+    "air limit --json"
+  ],
+  "role": "Read-only access and quota check",
+  "before": {
+    "time_utc": "2026-12-17T06:32:11+00:00",
+    "cli": "3.2.0",
+    "logged_in": true,
+    "ai_available": true,
+    "session_expired": false,
+    "proxy": "stopped"
+  },
+  "after": {
+    "time_utc": "2026-12-17T06:40:59+00:00",
+    "cli": "3.2.0",
+    "logged_in": true,
+    "ai_available": true,
+    "session_expired": false,
+    "proxy": "stopped"
+  },
+  "included_usage_delta": 0.22,
+  "top_up_usage_delta": 0.0,
+  "attribution": "Account-wide delta over the observation window. The completed Junie request reported 0.17 credits. The remaining 0.05 is unattributed."
+}

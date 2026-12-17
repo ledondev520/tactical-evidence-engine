@@ -1,0 +1,56 @@
+{
+  "tool": "PyCharm Community Edition",
+  "build": "PyCharm 2024.3.5 (build PC-243.26053.29)",
+  "profile": "Scouting",
+  "inspections": [
+    "PyBroadExceptionInspection",
+    "PyChainedComparisonsInspection",
+    "PyComparisonWithNoneInspection",
+    "PyDefaultArgumentInspection",
+    "PyPep8NamingInspection",
+    "PyRedundantParenthesesInspection",
+    "PyShadowingNamesInspection",
+    "PySimplifyBooleanCheckInspection",
+    "PyUnboundLocalVariableInspection",
+    "PyUnreachableCodeInspection",
+    "PyUnusedLocalInspection"
+  ],
+  "analyzed_python": [
+    "check.py",
+    "engine/__init__.py",
+    "engine/analysis.py",
+    "engine/grid.py",
+    "scripts/aggregate_grid_cloud.py",
+    "scripts/shard_scouting_data.py",
+    "tests/__init__.py",
+    "tests/test_coverage.py",
+    "tests/test_engine.py",
+    "tests/test_launch.py",
+    "tests/test_sharding.py"
+  ],
+  "external_files": 0,
+  "inspection_reports": [
+    "PyPep8NamingInspection.xml"
+  ],
+  "runner": "_jb_unittest_runner.py --path tests",
+  "tests_completed": 41,
+  "failed": 0,
+  "ignored": 0,
+  "hashes": {
+    ".idea/inspectionProfiles/Scouting.xml": "f11a94de1e6444fb7f10b9567b31a00743f1ce6a0c1d98bdf424ae166e90a694",
+    ".idea/tactical.iml": "223959319e7455feb148ad1f835dc770184275bd221d0a188f3820fc28e1959e",
+    "check.py": "3496c56c6596e1644ef13d8bcbbe08b114956039e968add43eeaf17bb454496b",
+    "engine/__init__.py": "8fb64bbfd1170c22a2683e37dd0bdb4ca44fcbcb96d464adb26dd6d06dc0730d",
+    "engine/analysis.py": "a16b4ce6860ee23f38a89445fad65d49fd75e1f9125937f856d2a3de429a6658",
+    "engine/grid.py": "a80a8178e6cc4cc5878a1163af822ced69cfc1555b4ea2684cb1bcb9c133fd14",
+    "scripts/aggregate_grid_cloud.py": "c860fc2eae98e6cc506ab69fc11b802d13e03abb2faa32d6da151dffcd70080f",
+    "scripts/shard_scouting_data.py": "7bcd7e1d94c0194bddf31d7e00aac8577ebc74c4012fcb353c6f1174459794ed",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_coverage.py": "fea24153300d7ad36656ad2dc41391db3824e0e325049481694ac9287d02dfe6",
+    "tests/test_engine.py": "252bb9f93f601a9c8b2e41e6229383954218e91fb4ef162c388da866ff8a8344",
+    "tests/test_launch.py": "f4ef689ef12ca98090fdf3537a85d10e09ad506798c1787de9dbb9f1c12323e5",
+    "tests/test_sharding.py": "3bd031b7e33fa389a8ae0b599af4cc313fb64a93e5b18b19751fdf5f86b3520d",
+    "web/app.js": "ec207a0f087bd2dca12051b39e557db126f7578117f5a3f75173044f81411204",
+    "web/style.css": "5bcd30eeb99990a8882c754019738dd7e1abc6a754ce25b7aea767d8654fa6ab"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "started": "2026-12-17T06:34:29+00:00",
+  "finished": "2026-12-17T06:40:11+00:00",
+  "exit": 0,
+  "model_requested": "default",
+  "arguments": [
+    "--skip-update-check",
+    "--log-prompt-usage",
+    "--trust-project",
+    "--mcp-default-locations=false",
+    "--model-default-locations=false",
+    "--skill-default-locations=false",
+    "--share-anonymous-statistics=false",
+    "--max-steps=24",
+    "--output-format=json",
+    "--task",
+    "<task>"
+  ],
+  "tool": "JetBrains Junie CLI",
+  "version": "26.12.2",
+  "build": "4327.4",
+  "model_observed": "gpt-6.1-terra",
+  "reported_prompt_credits": 0.17,
+  "usage_source": "JuniePromptUsage, numeric cost field for the completed task. No account details or session export.",
+  "scope": "Coach Brief, keyboard controls and automated tests. No ingestion or data edits.",
+  "initial_failure": "ReferenceError: buildCoachBrief is not defined",
+  "junie_checks": {
+    "new_synthetic_cases_passed": 11,
+    "existing_synthetic_coverage_cases_passed": 1,
+    "javascript_syntax": "passed",
+    "full_check_py_run_by_junie": false
+  },
+  "separate_offline_check": {
+    "baseline": 41,
+    "junie_output": 52,
+    "final": 54,
+    "skipped": 0
+  },
+  "files": [
+    {
+      "path": "web/app.js",
+      "baseline_sha256": "ec207a0f087bd2dca12051b39e557db126f7578117f5a3f75173044f81411204",
+      "junie_sha256": "a1676c6724aef34d90877934ccbc6109615044ffd8857d6ead1a22088bc41ce3",
+      "reviewed_sha256": "d4bb1ea8ea71ba60fefd67672db78888d2a37fa7e7a19acccac2b06bc0a57e23"
+    },
+    {
+      "path": "web/index.html",
+      "baseline_sha256": "c7b24170bad145716708d97e50a5e7e093afbaa22fac31bde18f470675ac8871",
+      "junie_sha256": "8c1a376a4561a81d639ed1acce41689cee2e449da8c2e9151544541857f949e1",
+      "reviewed_sha256": "9a4a09071f2e07dea8cc300a2da203fddd3451276df31417e2b525b106f5526d"
+    },
+    {
+      "path": "web/style.css",
+      "baseline_sha256": "5bcd30eeb99990a8882c754019738dd7e1abc6a754ce25b7aea767d8654fa6ab",
+      "junie_sha256": "ed45f662850f9941cc2dd13ba97afe32945615317b486dcb2a6771be4929cad0",
+      "reviewed_sha256": "967ad063b0515edb4764a34130c28066025e766d2d228d64b413a7b4dc98b208"
+    },
+    {
+      "path": "tests/test_coach_workflow.py",
+      "baseline_sha256": null,
+      "junie_sha256": "4fbff303844e28b06184d92a43e0ca3a6b3b32f1d8fd414759f5654e2ef170ce",
+      "reviewed_sha256": "9ad85301914ac9ff7eaaa2bc4308090a7e506cedf2dc9b0c8adf56e30be9fda3"
+    }
+  ],
+  "review": "Codex added the selected-cell preview, revised film questions and mobile layout, and added two regressions.",
+  "patch_sha256": "6a4a2d253f941433d9fe9565db655385133198e9bb795db515b3562b952c03c2"
+}

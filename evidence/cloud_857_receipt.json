@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "receipt_type": "cloud_full_grid_aggregation",
+  "duration_seconds": {
+    "sparse_clone": 60,
+    "full_aggregation": 2678,
+    "cloud_unittest": 0.986,
+    "total_cloud_pipeline": 2739
+  },
+  "coverage_and_totals": {
+    "indexed_series": 857,
+    "indexed_series_coverage_pct": 100.0,
+    "eligible_series_processed": 817,
+    "eligible_series_share_pct": 95.33,
+    "processed_games": 1983,
+    "eligible_games_expected": 1983,
+    "eligible_games_unseen": 0,
+    "eligible_games_coverage_pct": 100.0,
+    "unique_maps_count": 13,
+    "unique_maps": [
+      "abyss",
+      "ascent",
+      "bind",
+      "breeze",
+      "corrode",
+      "fracture",
+      "haven",
+      "icebox",
+      "lotus",
+      "pearl",
+      "split",
+      "summit",
+      "sunset"
+    ],
+    "unique_teams_count": 160,
+    "home_team_id": "79",
+    "home_team_name": "Cloud9",
+    "home_team_rows": 59,
+    "home_team_rounds": 962,
+    "initial_selection": {
+      "team_id": "4313",
+      "team_name": "Fusion",
+      "map": "haven",
+      "top_cell": "F3",
+      "distinct_round_hits": 176,
+      "rounds": 437
+    },
+    "cohort_rows": 6410,
+    "eligible_rounds": 40623,
+    "team_rounds": 81246,
+    "complete_inventory_team_rounds": 80363,
+    "operator_freeze_end_holds": 11464,
+    "total_ability_cast_events": 1340351,
+    "mapped_ability_cast_events": 1340086,
+    "mapped_ability_cast_pct": 99.98,
+    "ability_cast_sources": {
+      "interpolated": 1332322,
+      "nearby": 2059,
+      "feed": 5705,
+      "missing": 265
+    }
+  },
+  "failures_and_skips": {
+    "failed_series": 0,
+    "schema_exceptions": 0,
+    "skipped_no_valid_games_series": 40,
+    "eligible_games_unseen": 0,
+    "excluded_rounds": 1,
+    "game_rollbacks": 71,
+    "round_rollbacks": 206,
+    "ambiguous_rollbacks": 465,
+    "incomplete_freeze": 0,
+    "unknown_team_casts": 0,
+    "unlinked_supplements": 109403,
+    "active_series_without_supplement": 0
+  },
+  "exit_code": 0,
+  "publication_note": "Selected fields from the original cloud receipt. Infrastructure details and source record identifiers omitted.",
+  "source_dataset": {
+    "pinned_commit": "af2355877299e99b27e247951415e6fb5a40fc82"
+  },
+  "artifact": {
+    "relative_path": "web/data/aggregated_scouting.json",
+    "sha256": "2d2b89275bf8e5e20d371e2bb73422fd0674e8592428fa3bfad91b0e6378ca2a",
+    "bytes": 12088760,
+    "schema_version": 1
+  },
+  "verification": {
+    "cloud_unittest": {
+      "command": "python3 -m unittest discover -s tests -v",
+      "passed": 28,
+      "total": 28,
+      "elapsed_seconds": 0.986,
+      "status": "OK"
+    }
+  }
+}

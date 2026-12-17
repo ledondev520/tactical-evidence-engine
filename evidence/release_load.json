@@ -1,0 +1,112 @@
+[
+  {
+    "width": 1920,
+    "ready_ms": 111.5,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "ready_ms": 95.7,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "ready_ms": 113.9,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      23591,
+      20545
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "ready_ms": 97,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "ready_ms": 95.3,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "ready_ms": 76.4,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "ready_ms": 97.3,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "ready_ms": 180.6,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "ready_ms": 180.2,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "ready_ms": 97.3,
+    "page_bytes": 106518,
+    "json": [
+      20563,
+      20545,
+      23591
+    ],
+    "overflow": 0
+  }
+]

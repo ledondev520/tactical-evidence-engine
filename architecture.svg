@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="234" viewBox="0 0 992 234" role="img" aria-labelledby="title desc">
+ <title id="title">From GRID to a coach's review</title>
+ <desc id="desc">Private input and streaming Python analysis produce aggregate cells for a static browser report.</desc>
+ <rect width="992" height="234" rx="18" fill="#f4f6fa"/>
+ <g font-family="system-ui, sans-serif">
+  <g fill="#54657f" font-size="12" font-weight="700" letter-spacing="1.3">
+   <text x="25" y="32">EXTERNAL INPUT</text><text x="268" y="32">PRIVATE WORKER</text>
+   <text x="516" y="32">AGGREGATES</text><text x="762" y="32">COACH VIEW</text>
+  </g>
+  <g fill="#fff" stroke="#d5dfea">
+   <rect x="20" y="50" width="211" height="160" rx="12"/>
+   <rect x="265" y="50" width="211" height="160" rx="12"/>
+   <rect x="510" y="50" width="211" height="160" rx="12"/>
+   <rect x="755" y="50" width="217" height="160" rx="12" fill="#142441"/>
+  </g>
+  <path d="M233 130h26m-8-7 8 7-8 7m227-7h26m-8-7 8 7-8 7m227-7h26m-8-7 8 7-8 7" stroke="#315bec" stroke-width="2" fill="none"/>
+  <g fill="#162947" font-size="18" font-weight="700">
+   <text x="36" y="85">GRID index</text><text x="281" y="85">Python stream</text>
+   <text x="526" y="85">Statistical cells</text><text x="771" y="85" fill="#fff">Static dashboard</text>
+  </g>
+  <g fill="#476080" font-size="14">
+   <text x="36" y="119">Session validity<tspan x="36" dy="26">Series JSONL + zstd</tspan><tspan x="36" dy="26">Cast supplements</tspan></text>
+   <text x="281" y="119">Join casts by event ID<tspan x="281" dy="26">Reverse cancellations</tspan><tspan x="281" dy="26">Snapshot each round</tspan></text>
+   <text x="526" y="119">Team, map, side, buy<tspan x="526" dy="26">Grid counts + Z bands</tspan><tspan x="526" dy="26">Inventory coverage</tspan></text>
+   <text x="771" y="119" fill="#d9e7ff">Heatmap + profile<tspan x="771" dy="26">Wilson intervals</tspan><tspan x="771" dy="26">Compare and review</tspan></text>
+  </g>
+ </g>
+</svg>
